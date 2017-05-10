@@ -7,3 +7,4 @@ Keep Doing:
 Consider:
 - Weak sprint end performance
 - Failed to meet sprint goals again
+- Not pleased with own performance
