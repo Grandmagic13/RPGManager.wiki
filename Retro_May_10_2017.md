@@ -6,3 +6,4 @@ Keep Doing:
 
 Consider:
 - Weak sprint end performance
+- Failed to meet sprint goals again
